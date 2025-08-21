@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video-Gallery</title>
+    <!--fontawesome 4.7.0 icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- style.css link-->
+    <link rel="stylesheet" type="text/css" href="video.css">
+</head>
+<body>
+    <input type="radio" name="photos" id="check1" checked>
+    <input type="radio" name="photos" id="check2">
+    <input type="radio" name="photos" id="check3">
+    <input type="radio" name="photos" id="check4">
+
+    <div class="container">
+        <h1>Our video gallery</h1>
+        <div class="top-content">
+            <h3>Video Gallery</h3>
+            <label for="check1">All Video</label>
+            <label for="check2">Nature Video</label>
+            <label for="check3">Flower video</label>
+            <label for="check4">Car video</label>
+            <button><a href="./index.html" target="_parent">Home</a></button>
+        </div>
+
+        <div class="photo-gallery" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+            <div class="pic nature" style="flex: 1 1 300px; max-width: 320px;">
+                <video src="asset/nature1.mp4" controls style="width: 100%; height: auto;"></video>
+            </div>
+            <div class="pic flower" style="flex: 1 1 300px; max-width: 320px;">
+                <video src="asset/nature2.mp4" controls style="width: 100%; height: auto;"></video>
+            </div>
+            <div class="pic nature" style="flex: 1 1 300px; max-width: 320px;">
+                <video src="asset/nature3.mp4" controls style="width: 100%; height: auto;"></video>
+            </div>
+            <div class="pic flower" style="flex: 1 1 300px; max-width: 320px;">
+                <video src="asset/flower3.mp4" controls style="width: 100%; height: auto;"></video>
+            </div>
+            <div class="pic nature" style="flex: 1 1 300px; max-width: 320px;">
+                <video src="asset/nature4.mp4" controls style="width: 100%; height: auto;"></video>
+            </div>
+            <div class="pic flower" style="flex: 1 1 300px; max-width: 320px;">
+                <video src="asset/flower2.mp4" controls style="width: 100%; height: auto;"></video>
+            </div>
+            <div class="pic car" style="flex: 1 1 300px; max-width: 320px;">
+                <video src="asset/car2.mp4" controls style="width: 100%; height: auto;"></video>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

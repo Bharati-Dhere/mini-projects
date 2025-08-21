@@ -1,0 +1,67 @@
+@media (max-width: 991px){
+    h1{
+        font-size:2.1875rem;
+    }
+    h2{
+        font-size:1.1375rem;
+    }
+    .text-content{
+        width: 100%;
+    }
+    .wrapper{
+        padding-top: 4.25rem;
+        padding-bottom: 3.25rem;
+    }
+
+    /* navabr */
+    .navigation-wrap{
+        text-align: center;
+        background-color: var(--white-color);
+    }
+    .navigation-wrap .nav-link{
+        line-height: 1.875rem;
+    }
+    .navigation-wrap .navbar-toggler{
+        margin-right: 2rem;
+    }
+
+    .home-section .home-bg img{
+        position: absolute;
+        right: 4rem;
+    }
+    /* carousel */
+    .testimonial-section .carousel-item .carousel-caption p{
+        padding: 0;
+        font-size: 1.1rem;
+    }
+    .testimonial-section .carousel-indicators{
+        bottom: -3.9125rem;
+    }
+}
+
+@media (max-width: 767px){
+    h1{
+        font-size: 30px;
+    }
+    .home-section .home-bg img{
+        width: 10rem;
+        height: 15rem;
+        position: absolute;
+        bottom: 9rem;
+        right: 4rem;
+    }
+    
+    /* navabr */
+    .navigation-wrap .navbar-brand img{
+        width: 12rem;
+    }
+}
+
+@media (max-width:450px){
+    .home-section .home-bg img{
+        display: none;
+    }
+    .testimonial-section .carousel-item{
+        padding: 13rem auto;
+    }
+}

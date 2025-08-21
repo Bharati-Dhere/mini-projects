@@ -1,0 +1,436 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+input
+{
+    display: none;
+}
+.container
+{
+    width: 100%;
+    text-align: center;
+    max-width: 1200px;
+    margin: auto;
+}
+h1
+{
+    font-weight: normal;
+    font-size: 35px;
+    position: relative;
+    margin: 40px 0;
+    text-transform: uppercase;
+    color:rgb(100, 62, 236);
+}
+h1::before
+{
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background-color: crimson;
+    bottom: -10px;
+    left: 50%;
+    transform: translate(-50%);
+    animation: animate 4s linear infinite;
+}
+@keyframes animate
+{
+    0%{
+        width: 100px;
+    }
+    50%{
+        width: 200px;
+    }
+    100%{
+        width: 100px;
+    }
+}
+.top-content
+{
+    background-color: aliceblue;
+    width: 90%;
+    margin: 0 auto 20px auto;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+    box-shadow: 3px 3px 5px rgb(128, 161, 233);
+}
+h3
+{
+    height: 100%;
+    background-color: rgb(128, 161, 233);
+    line-height: 60px;
+    padding: 0 50px;
+    color: aliceblue;
+    text-transform: uppercase;
+}
+label
+{
+    display: inline-block;
+    height: 100%;
+    padding: 0 3px;
+    margin: 0 10px;
+    line-height: 60px;
+    font-size: 18px;
+    color: rgb(153, 153, 229);
+    cursor: pointer;
+    transition: .5s;
+}
+label:hover
+{
+   color: rgb(100, 62, 236); 
+}
+a
+{
+    text-decoration: none;
+    line-height: 60px;
+    font-size: 18px;
+    color: rgb(153, 153, 229);
+}
+a:hover
+{
+   color: rgb(100, 62, 236); 
+}
+h2{
+    font-weight: normal;
+    font-size: 30px;
+    position: relative;
+    margin: 10px 0 10px 0;
+    text-transform: uppercase;
+    color:rgb(100, 62, 236);
+}
+
+.next{
+    width: 100px;
+    height: 60px;
+    border: 1px solid rgb(128, 161, 233);
+    border-radius: 15px;
+    box-shadow: 3px 3px 5px rgb(128, 161, 233);
+    background-color: rgb(128, 161, 233);
+    margin: 10px 0 10px 0;
+    
+}
+.next a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 18px;
+}
+.next:hover{
+    background: aliceblue;
+}
+.next a:hover{
+    color: rgb(128, 161, 233);
+}
+.photo-gallery
+{
+    width: 90%;
+    margin: 15px auto 15px auto;
+    padding-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap:20px;
+}
+.pic
+{
+    position: relative;
+    height: 230px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px rgb(128, 161, 233);
+    cursor: pointer;
+    transition: .5s;
+}
+.pic img
+{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.pic::before
+{
+    content: "PHOTO GALLERY";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: aliceblue;
+    font-size: 22px;
+    font-weight: bold;
+    width: 100%;
+    margin-top: -100px;
+    opacity: 0;
+    transition: .3s;
+    transition-delay: .2s;
+    z-index: 1;
+}
+.pic::after
+{
+    content: "";
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    border-radius: 10px;
+    height: 0;
+    background-color: rgba(177, 177, 247, 0.795);
+    transition: .3s;
+}
+.pic:hover::after
+{
+    height: 100%;
+
+}
+.pic:hover::before
+{
+    margin-top: 0;
+    opacity: 1;
+}
+.picv
+{
+    position: relative;
+    height: 230px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px rgb(128, 161, 233);
+    cursor: pointer;
+    transition: transform .4s ease;
+}
+.picv video {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform .3s ease;
+}
+.picv:hover
+{
+    transform: scale(1.1);
+    z-index: 1;
+}
+.picv:hover video
+{
+    transform: scale(1.1);
+    z-index: 1;
+    transition: .2s ease-in-out;
+    transition-delay: .1s;
+}
+
+.pica
+{
+    position: relative;
+    height: 300px;
+    background: rgba(191, 191, 248, 0.678);
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px rgb(128, 161, 233);
+    cursor: pointer;
+    transition: .5s;
+}
+.pica img
+{
+    width: 100%;
+    height:75%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.pica audio
+{
+    width: 80%;
+    height: 60px;
+    margin-top: 2px;
+    
+}
+.pica:hover
+{
+    transform: scale(1.3);
+    z-index: 1;
+    background: rgba(128, 161, 233, 0.637);
+}
+/* .pica:hover audio
+{
+    transform: scale(1.3);
+    z-index: 1;
+    transition: .4s ease-in-out;
+    transition-delay: .2s;
+} */
+
+.pice
+{
+    position: relative;
+    height: 230px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px rgb(128, 161, 233);
+    cursor: pointer;
+    transition: .5s;
+    overflow: hidden;
+}
+.pice iframe
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#check1:checked ~ .container .home
+{
+    opacity: 1;
+    transform: scale(1);
+    position: relative;
+    transition: .5s;
+}
+
+#check2:checked ~ .container .home .photo-gallery 
+{
+    transform: scale(1);
+    opacity: 1;
+    position: relative;
+   
+}
+
+#check2:checked ~ .container .home .video-gallery,
+#check2:checked ~ .container .home .audio-gallery,
+#check2:checked ~ .container .home .embed-gallery
+{
+    opacity: 0;
+    transform: scale(0);
+    position: relative;
+    transition: .0s;
+    display: none;
+}
+
+#check2:checked ~ .container .home .photo-gallery 
+{
+    transform: scale(1);
+    opacity: 1;
+    position: relative;
+   
+}
+
+#check2:checked ~ .container .home .video-gallery,
+#check2:checked ~ .container .home .audio-gallery,
+#check2:checked ~ .container .home .embed-gallery
+{
+    opacity: 0;
+    transform: scale(0);
+    position: relative;
+    transition: .0s;
+    display: none;
+}
+
+#check3:checked ~ .container .home .video-gallery 
+{
+    transform: scale(1);
+    opacity: 1;
+    position: relative;
+   
+}
+
+#check3:checked ~ .container .home .photo-gallery,
+#check3:checked ~ .container .home .audio-gallery,
+#check3:checked ~ .container .home .embed-gallery
+{
+    opacity: 0;
+    transform: scale(0);
+    position: relative;
+    transition: .0s;
+    display: none;
+}
+
+#check4:checked ~ .container .home .audio-gallery 
+{
+    transform: scale(1);
+    opacity: 1;
+    position: relative;
+   
+}
+
+#check4:checked ~ .container .home .video-gallery,
+#check4:checked ~ .container .home .photo-gallery,
+#check4:checked ~ .container .home .embed-gallery
+{
+    opacity: 0;
+    transform: scale(0);
+    position: relative;
+    transition: .0s;
+    display: none;
+}
+
+#check5:checked ~ .container .home .embed-gallery 
+{
+    transform: scale(1);
+    opacity: 1;
+    position: relative;
+   
+}
+
+#check5:checked ~ .container .home .video-gallery,
+#check5:checked ~ .container .home .audio-gallery,
+#check5:checked ~ .container .home .photo-gallery
+{
+    opacity: 0;
+    transform: scale(0);
+    position: relative;
+    transition: .0s;
+    display: none;
+}
+.footer{
+    width: 100%;
+    height: auto;
+    background: rgb(45, 45, 46);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+}
+.footer a{
+    text-decoration: none;
+    color: rgba(240, 248, 255, 0.856);
+}
+.footer a:hover{
+    color: rgb(158, 158, 250);
+}
+@media (max-width: 1024px) {
+    .photo-gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .photo-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    h1 {
+        font-size: 24px;
+        margin: 20px 0;
+    }
+
+    h3 {
+        padding: 0 20px;
+        font-size: 14px;
+    }
+
+    label {
+        font-size: 16px;
+        padding: 0 5px;
+    }
+
+    .top-content {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+}

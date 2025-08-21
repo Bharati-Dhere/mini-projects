@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <!--fontawesome 4.7.0 icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- style.css link-->
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    
+    <input type="radio" name="photos" id="check1" checked>
+    <input type="radio" name="photos" id="check2">
+    <input type="radio" name="photos" id="check3">
+    <input type="radio" name="photos" id="check4">
+    <input type="radio" name="photos" id="check5">
+
+
+    <div class="container">
+        <h1>Our gallery</h1>
+        <div class="top-content">
+            <h3>All Gallery</h3>
+            
+            <label for="check1">Home</label>
+            <label for="check2"><a href="#photo" >Photo</a> </label>
+            <label for="check3"><a href="#video">Video</a></label>
+            <label for="check4"><a href="#audio" >Audio</a></label>
+            <label for="check5"><a href="#embed" >Embed</a></label>
+        </div>
+        
+        <!-- image -->
+        <section class="photo" id="photo">
+            <h2>Photo Gallery</h2>
+            <div class="photo-gallery">
+                <div class="pic nature">
+                        <img src="images/nature1.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower1.jpg" alt="not found img">
+                </div>
+                <div class="pic car">
+                        <img src="images/vehical1.jpg" alt="not found img">
+                </div>
+                <div class="pic nature">
+                        <img src="images/nature2.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower2.jpg" alt="not found img">
+                </div>
+                <div class="pic car">
+                        <img src="images/vehical2.jpg" alt="not found img">
+                </div>
+                <div class="pic nature">
+                        <img src="images/nature3.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower3.jpg" alt="not found img">
+                </div>
+                <div class="pic car">
+                        <img src="images/vehical3.jpg" alt="not found img">
+                </div>
+                <div class="pic nature">
+                        <img src="images/nature4.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower4.jpg" alt="not found img">
+                </div>
+                <div class="pic car">
+                        <img src="images/vehical4.jpg" alt="not found img">
+                </div>
+                <div class="pic nature">
+                        <img src="images/nature5.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower5.jpg" alt="not found img">
+                </div>
+                <div class="pic nature">
+                        <img src="images/nature6.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower6.jpg" alt="not found img">
+                </div>
+                <div class="pic nature">
+                        <img src="images/nature8.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower7.jpg" alt="not found img">
+                </div>
+                <div class="pic nature">
+                        <img src="images/nature9.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower8.jpg" alt="not found img">
+                </div>
+                <div class="pic flower">
+                        <img src="images/flower9.jpg" alt="not found img">
+                </div>
+            </div>
+            <button class="next"> <a href="./image.html" target="_blank">See More</a></button>
+        </section>
+        
+        <!-- video -->
+        <section class="video" id="video">
+            <h2>Video Gallery</h2>
+            <div class="photo-gallery">
+                <div class="picv nature">
+                        <video src="asset/nature1.mp4" controls></video>
+                </div>
+                <div class="picv flower">
+                        <video src="asset/nature2.mp4" controls></video>
+                </div>
+                <div class="picv nature">
+                        <video src="asset/nature3.mp4" controls></video>
+                </div>
+                <div class="picv flower">
+                        <video src="asset/flower3.mp4" controls></video>
+                </div>
+                <div class="picv nature">
+                        <video src="asset/nature1.mp4" controls></video>
+                </div>
+                <div class="picv flower">
+                        <video src="asset/nature2.mp4" controls></video>
+                </div>
+                <div class="picv car">
+                        <video src="asset/car2.mp4" controls></video>
+                </div>
+                <div class="picv nature">
+                        <video src="asset/nature4.mp4" controls></video>
+                </div>
+                <div class="picv flower">
+                        <video src="asset/flower2.mp4" controls></video>
+                </div>
+                <div class="picv car">
+                        <video src="asset/car2.mp4" controls></video>
+                </div>
+            </div>
+            <button class="next"> <a href="./video.html" target="_blank">See More</a></button>
+        </section>
+
+        <!-- audio -->
+        <section class="audio" id="audio">
+            <h2>Audio Gallery</h2>
+            <div class="photo-gallery">
+                <div class="pica nature">
+                        <img src="images/nature1.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower1.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica car">
+                        <img src="images/vehical1.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica nature">
+                        <img src="images/nature2.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower2.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica car">
+                        <img src="images/vehical2.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica nature">
+                        <img src="images/nature3.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower3.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica car">
+                        <img src="images/vehical3.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica nature">
+                        <img src="images/nature4.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower4.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica car">
+                        <img src="images/vehical4.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica nature">
+                        <img src="images/nature5.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower5.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica nature">
+                        <img src="images/nature6.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower6.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica nature">
+                        <img src="images/nature8.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower7.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica nature">
+                        <img src="images/nature9.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower8.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+                <div class="pica flower">
+                        <img src="images/flower9.jpg" alt="not found img">
+                    <audio controls >
+                            <source src="asset/relaxing-krishna-flute-music-deep-sleep-relaxing-music-292793.mp3" >
+                    </audio>
+                </div>
+            </div>
+            <button class="next"> <a href="./audio.html" target="_blank">See More</a></button>
+        </section>
+
+        <!-- embed -->
+        <section class="embed" id="embed">
+            <h2>Audio Gallery</h2>
+            <div class="photo-gallery">
+                <div class="pice youtube">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/4WjtQjPQGIs?si=Ga6xmqq63iNQv9dR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen muted></iframe>
+                </div>
+                <div class="pice maps">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.0678125940735!2d73.84738757436799!3d18.525837469014924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c148e492e145%3A0xfa28415f4a85e89!2sLinkcode%20%7C%20GenAI%20%7C%20Java%20%7C%20Node%20%7C%20Basic%20to%20Advance%20%7C%20Data%20Science!5e0!3m2!1sen!2sin!4v1749217142584!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="pice maps">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.2599364092307!2d73.75904287437112!3d18.652328065137933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e36aaaaaab%3A0x2751d91fb2930f7d!2sPCP%20-%20Pimpri%20Chinchwad%20Polytechnic%20College!5e0!3m2!1sen!2sin!4v1749217374253!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="pice youtube">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/NkwFxeHARqc?si=b8RsbhRfky11fRQL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen muted></iframe>
+                </div>
+                <div class="pice maps">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60485.12130574107!2d73.72731499363903!3d18.64962728823657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76cf2f9bb%3A0x51c2a6d121bcc6c8!2sNigdi%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1749217404778!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="pice youtube">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/X8BYu3dMKf0?si=kAJUs5xjndtHdBmh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="pice youtube">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/iVd2z-f5yuM?si=7oF7G3_SthCu--3j" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="pice websites">
+                    <a href="https://www.wikipedia.org" target="_blank">
+                        <iframe src="  https://www.wikipedia.org" class="embed-iframe" muted></iframe>
+                    </a>      
+                </div>
+                <div class="pice maps">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.426720901804!2d73.75370578885493!3d18.644837800000012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9f1ca8dab03%3A0x6237cfbd36f9acf9!2sD.Y.%20Patil%20College%20of%20Engineering!5e0!3m2!1sen!2sin!4v1749217461869!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="pice youtube">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/J11Qme3vAio?si=dxio66m1IUdhmzr7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  
+                </div>
+                <div class="pice maps">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120893.15319836808!2d73.32932027818623!3d18.757510361856017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be801098bdf8145%3A0x696b4a60a5e28658!2sLonavala%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1749217498458!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <button class="next"> <a href="./embed.html" target="_blank">See More</a></button>
+        </section>
+
+        <!-- footer -->
+        <section class="footer">
+            <a href="#photo">@Photo Gallery</a>
+            <a href="#video">@video Gallery</a>
+            <a href="#audio">@audio Gallery</a>
+            <a href="#embed">@embed Gallery</a>
+        </section>
+    </div>
+</body>
+</html>
